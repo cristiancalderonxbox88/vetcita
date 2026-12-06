@@ -4,7 +4,7 @@
   "description": "Sistema web de reserva de citas para la clínica veterinaria Huellitas (proyecto Scrum - SDLC)",
   "type": "module",
   "scripts": {
-    "test": "node --test",
+    "test": "node --test --test-reporter=spec",
     "start": "npx --yes serve src"
   },
   "author": "Cristian Calderón",
